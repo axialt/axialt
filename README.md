@@ -7,7 +7,7 @@ I work on digital hardware, embedded C systems, and hands-on electronics prototy
 ### What I'm Working On
 
 - **RISC-V Processor on GateMate FPGA (`Verilog`)** — Building an RV32I processor from scratch targeting a Cologne Chip GateMate FPGA board *(early RTL & verification work in progress; code repo coming soon)*.
-- **[Multi-Board Embedded Control System (`TU/e 5EWC0`)](https://github.com/axialt/pynq-embedded-control)** — Four-board **PYNQ-Z2** closed-loop system in C (`libpynq`) combining optical heartbeat & audio sensor acquisition, inter-board UART messaging, decision logic, a 12 V Darlington high-side PWM motor stage, unit/integration tests, and a C/WebAssembly simulator.
+- **[Multi-Board Embedded Control System (`TU/e 5EWC0`)](https://github.com/axialt/pynq-embedded-control)** — Four-board **PYNQ-Z2** closed-loop C system (`libpynq`) with optical heartbeat & audio sensing, 9600-baud UART backbone messaging, a verified 12 V Darlington high-side PWM motor stage (4.5-min closed-loop bench run from 202 to 75 BPM), bench test/log-verification tools, and a C/WebAssembly simulator.
 - **Discrete-Component Primitive Computer** — Built a small binary computer from fundamental electronic components to store and retrieve data at the logic level.
 - **Autonomous Robotics & Mechanical Prototyping** — Custom circuit boards, Arduino microcontrollers, sensor/motor interfacing, and AutoCAD 3D enclosures.
 
